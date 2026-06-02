@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Квадратный квиз</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card" id="app">
+    <div class="header">
+        <div class="title">
+            🧮 Квадратный квиз
+            <span>8 кл</span>
+        </div>
+        <div class="stat-group">
+            <div class="stat-item">
+                <div class="num" id="scoreDisplay">0</div>
+                <div class="lbl">Очки</div>
+            </div>
+            <div class="stat-item">
+                <div class="num" id="totalDisplay">0</div>
+                <div class="lbl">Всего</div>
+            </div>
+            <div class="stat-item">
+                <div class="num" id="correctPct">0%</div>
+                <div class="lbl">Верно</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="difficulty-section">
+        <div>
+            <div class="diff-label">Уровень</div>
+            <div class="diff-value medium" id="diffLabel">Средний</div>
+        </div>
+        <div class="diff-dots" id="diffDots">
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+        <div class="streak" id="streakDisplay">
+            🔥 <span class="count">0</span> прав.
+        </div>
+    </div>
+
+    <div class="question-area" id="questionArea">
+        <div class="question-type-badge" id="typeBadge">Уравнение</div>
+        <div class="equation fade-in" id="equationDisplay">x² − 5x + 6 = 0</div>
+        <div class="question-text" id="questionText">Решите уравнение:</div>
+    </div>
+
+    <div class="options" id="optionsContainer">
+        <button class="option-btn" data-idx="0"><span class="idx">A</span>2; 3</button>
+        <button class="option-btn" data-idx="1"><span class="idx">B</span>−2; −3</button>
+        <button class="option-btn" data-idx="2"><span class="idx">C</span>1; 6</button>
+        <button class="option-btn" data-idx="3"><span class="idx">D</span>−1; −6</button>
+    </div>
+
+    <div class="feedback" id="feedback"></div>
+
+    <div class="bottom-bar">
+        <button class="reset-btn" id="resetBtn">⟳ Заново</button>
+        <span id="questionCounter">Вопрос 1</span>
+        <button class="next-btn" id="nextBtn">Следующий →</button>
+    </div>
+</div>
+
+<script src="quiz.js"></script>
+</body>
+</html>
